@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-20261204-w01223-a0721.svg">
-  <img alt="Lacc — быстрый клиент для сетевых подключений. Возможности: один клик, импорт по ссылке / ключу / QR, мультиплексирование и фрагментация TLS, гибкая маршрутизация, две темы, автообновления. Платформы: Windows v0.12.23, Android v0.7.21, iOS — скоро." src="assets/banner-light-20261204-w01223-a0721.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-20261205-w01224-a0721.svg">
+  <img alt="Lacc — быстрый клиент для сетевых подключений. Возможности: один клик, импорт по ссылке / ключу / QR, мультиплексирование и фрагментация TLS, гибкая маршрутизация, две темы, автообновления. Платформы: Windows v0.12.24, Android v0.7.21, iOS — скоро." src="assets/banner-light-20261205-w01224-a0721.svg" width="100%">
 </picture>
 
 <p align="center">
